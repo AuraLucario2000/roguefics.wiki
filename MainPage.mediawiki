@@ -1,1 +1,0 @@
-Roguefics for All is a roguefic engine based on [http://http://roguetemple.com/z/noteye Necklace of the Eye] and baby's first Roguefic.
